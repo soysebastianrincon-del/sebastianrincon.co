@@ -145,6 +145,11 @@ Reglas del formato:
 - `shopify-en-colombia-pagos-y-envios`: vender con Shopify en Colombia (pasarelas de pago, pesos, envíos, facturación)
 - `shopify-vs-otras-plataformas`: Shopify vs WooCommerce, Tiendanube y otras opciones
 - `tienda-shopify-que-convierta`: checklist para que tu tienda Shopify convierta el tráfico de pauta
+- `como-contratar-google-ads`: qué preguntar y revisar antes de contratar Google Ads
+- `agencia-de-marketing-digital-en-ecuador`: cómo elegir agencia en Ecuador (Since Marketing Ecuador)
+- `publicidad-para-medicos-en-colombia`: Google y Meta para conseguir pacientes y valoraciones
+- `quien-crea-tu-tienda-shopify-en-colombia`: agencia de Shopify, freelancer o hacerla tú
+- `landing-page-pagina-web-o-tienda`: diferencia entre landing, página web y tienda en línea
 - `catalogo-de-shopify-para-anuncios`: conectar Shopify con el catálogo de Meta y Google Shopping
 
 **empresas-de-servicios**

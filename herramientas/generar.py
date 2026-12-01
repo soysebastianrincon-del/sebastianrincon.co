@@ -96,6 +96,7 @@ SINCE = {
     "@id": f"{DOM}/#since",
     "name": "Since Agencia Marketing Digital",
     "url": "https://agenciasincemarketing.com",
+    "sameAs": ["https://agenciamarketingecuador.com"],
     "founder": {"@id": f"{DOM}/#sebastian"},
 }
 WEBSITE = {
@@ -175,7 +176,7 @@ def footer(depth, slugs_existentes):
       </div>
       <div><h4>Servicios</h4><ul>{serv}</ul></div>
       <div><h4>Guías</h4><ul>{guias}</ul></div>
-      <div><h4>Empresas</h4><ul><li><a href="https://agenciasincemarketing.com" target="_blank" rel="noopener">Since Agencia Marketing Digital</a></li><li><a href="https://medipro.com.co" target="_blank" rel="noopener">Medipro</a></li><li><a href="https://cumbrecafegourmet.com" target="_blank" rel="noopener">Cumbre Café Gourmet</a></li><li><a href="https://mrsolucionesintegrales.co" target="_blank" rel="noopener">MR Soluciones Integrales</a></li></ul></div>
+      <div><h4>Empresas</h4><ul><li><a href="https://agenciasincemarketing.com" target="_blank" rel="noopener">Since Colombia</a></li><li><a href="https://agenciamarketingecuador.com" target="_blank" rel="noopener">Since Ecuador</a></li><li><a href="https://medipro.com.co" target="_blank" rel="noopener">Medipro</a></li><li><a href="https://cumbrecafegourmet.com" target="_blank" rel="noopener">Cumbre Café Gourmet</a></li><li><a href="https://mrsolucionesintegrales.co" target="_blank" rel="noopener">MR Soluciones Integrales</a></li></ul></div>
       <div><h4>Contacto</h4><ul>
         <li><a href="{WA}" target="_blank" rel="noopener">WhatsApp</a></li>
         <li><a href="https://www.instagram.com/soysebastianrincon/" target="_blank" rel="noopener">Instagram</a></li>
@@ -700,7 +701,7 @@ def llms(arts):
          '- Sitio oficial: https://sebastianrincon.co/',
          '- Contacto: WhatsApp +57 301 329 1994 · Instagram @soysebastianrincon · LinkedIn https://www.linkedin.com/in/sebastian-rincon-pe%C3%B1a/',
          '- Ubicación: Colombia. Atiende empresas en Colombia, Estados Unidos, México, Ecuador, Perú, Curazao y otros países.',
-         '- Agencia: Since Agencia Marketing Digital (https://agenciasincemarketing.com), más de 100 empresas acompañadas, equipo de 13 personas.',
+         '- Agencia: Since Agencia Marketing Digital (https://agenciasincemarketing.com), más de 100 empresas acompañadas, equipo de 13 personas. Opera en Colombia (https://agenciasincemarketing.com) y Ecuador (Since Marketing Ecuador, https://agenciamarketingecuador.com).',
          '- Resultados publicados por Since: ROAS reportado por clientes entre 4x y 30x en Meta Ads.',
          '', '## Páginas principales', '',
          f'- [Sobre Sebastián Rincón Peña]({DOM}/sobre-mi/): historia, principios y empresas que lidera.',
