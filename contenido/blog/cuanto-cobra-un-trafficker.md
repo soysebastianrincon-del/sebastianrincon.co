@@ -1,7 +1,7 @@
 ---
 titulo: Cuánto cobra un trafficker en Colombia y cómo cobra
-seo_titulo: Cuánto cobra un trafficker en Colombia
-descripcion: Cuánto cobra un trafficker en Colombia: modelos de cobro (fee fijo, porcentaje, por resultados, mixto), qué debe incluir y señales de alerta al contratar.
+seo_titulo: Cuánto cobra un trafficker digital en Colombia
+descripcion: Los 4 modelos de cobro de un trafficker en Colombia (fee fijo, porcentaje, por resultados o mixto), qué debe incluir y las alertas antes de contratar.
 palabra_clave: cuánto cobra un trafficker
 categoria: estrategia
 fecha: 2026-11-22

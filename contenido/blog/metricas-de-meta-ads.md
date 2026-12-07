@@ -1,7 +1,7 @@
 ---
 titulo: Métricas de Meta Ads: cómo leer tu reporte sin enredarte
-seo_titulo: Métricas de Meta Ads: cómo leer tu reporte
-descripcion: Qué significan CPM, CTR, CPC, CPA, ROAS y frecuencia en Meta Ads, cómo se relacionan y en qué orden leerlas para saber si tu campaña de verdad vende.
+seo_titulo: Métricas de Meta Ads: CPM, CTR, CPA y ROAS
+descripcion: Qué mide cada métrica de Meta Ads (CPM, CTR, CPC, CPA, ROAS y frecuencia), qué valores revisar y en qué orden leer tu reporte para saber si tu campaña vende.
 palabra_clave: métricas de Meta Ads
 categoria: meta-ads
 fecha: 2026-11-22

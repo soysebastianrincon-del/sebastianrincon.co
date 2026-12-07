@@ -5,6 +5,7 @@ descripcion: Cómo configurar campañas de mensajes a WhatsApp en Meta Ads, qué
 palabra_clave: campañas de WhatsApp Meta Ads
 categoria: meta-ads
 fecha: 2026-11-22
+actualizado: 2026-12-07
 resumen: Las campañas de WhatsApp en Meta Ads llevan a la persona del anuncio a un chat con tu negocio. Funcionan si eliges el objetivo correcto, mides cuántas conversaciones terminan en venta y respondes rápido.
 ---
 
@@ -13,6 +14,28 @@ Las campañas de WhatsApp con Meta Ads son anuncios en Facebook e Instagram que,
 Funcionan muy bien cuando tres cosas están en orden: el objetivo de campaña es el correcto, el mensaje del anuncio filtra a quien no va a comprar y alguien responde rápido y con un proceso. Si falla la tercera, ninguna optimización de pauta te salva.
 
 Ventas por WhatsApp es una de mis especialidades. Con el equipo de Since hemos manejado una cuenta con más de 25.000 mensajes a WhatsApp y 924 clientes potenciales calificados. Ahí aprendimos que el volumen de mensajes no es el resultado: lo que importa es cuántos se vuelven clientes.
+
+## ¿Qué es una campaña de WhatsApp?
+
+Una campaña de WhatsApp es cualquier acción de marketing que usa WhatsApp como canal para vender: atraer gente nueva al chat o escribirle a gente que ya te conoce. Cuando alguien busca "campañas de WhatsApp" o "campaña de marketing de WhatsApp" puede estar hablando de tres cosas muy distintas, y confundirlas es el primer error.
+
+### Tipos de campañas de marketing por WhatsApp
+
+| Tipo | A quién le llega | Para qué sirve | Qué necesitas |
+|---|---|---|---|
+| Anuncios que abren chat (Meta Ads) | Gente nueva que aún no te conoce | Conseguir conversaciones y clientes | Página de Facebook, WhatsApp Business y presupuesto de pauta |
+| Mensajes masivos con la API de WhatsApp Business | Contactos que ya aceptaron recibir tus mensajes | Promociones, recompra, recordatorios | Un proveedor de la API, plantillas aprobadas por Meta y permiso del cliente |
+| Listas de difusión en la app de WhatsApp Business | Contactos que tienen tu número guardado | Avisos a una base pequeña | Solo la app, con límites de contactos y de envíos |
+
+**1. Anuncios que abren chat.** Es lo que este artículo explica a fondo: una campaña de mensajes en Meta Ads, con anuncios en Facebook e Instagram cuyo botón abre WhatsApp. Es la única de las tres que te trae clientes nuevos. Pagas por la pauta, no por cada mensaje que respondes.
+
+**2. Mensajes masivos con la API.** La API de WhatsApp Business permite escribirle a miles de personas a la vez con plantillas que Meta revisa antes de aprobarlas. A diciembre de 2026, Meta cobra por cada mensaje de plantilla de marketing que se entrega, y la tarifa depende del país del destinatario. Solo puedes escribirle a quien dio su permiso (por ejemplo, al comprar o en un formulario). Si mandas a bases compradas o a gente que no te conoce, te bloquean, baja la calidad de tu número y Meta te limita los envíos.
+
+**3. Listas de difusión.** Vienen en la app gratuita de WhatsApp Business. El mensaje solo le llega a quien tiene tu número guardado, y las listas tienen un tope de contactos (256 por lista a la fecha). Sirven para un negocio pequeño con clientes fieles, no para escalar.
+
+### ¿Cuál te conviene?
+
+Si necesitas clientes nuevos, empiezas por los anuncios de Meta Ads a WhatsApp. Si ya tienes una base de clientes que compraron y aceptaron recibir mensajes, los mensajes masivos por la API son el canal de recompra. Lo ideal es combinarlas: la pauta llena la base y la API la trabaja después. Lo que no funciona es usar la difusión o los envíos masivos para reemplazar la pauta con gente que nunca te dio su número.
 
 ## ¿Cómo funcionan las campañas de WhatsApp en Meta Ads?
 
@@ -39,9 +62,21 @@ Así lo pienso yo:
 
 La lógica es la misma de siempre: Meta busca más de lo que le pides. Si le pides conversaciones, te va a traer gente que escribe. No necesariamente gente que compra. Por eso, a medida que tu cuenta madura, conviene mandarle señales más profundas, como clientes calificados o ventas cerradas.
 
+## Cómo conectar WhatsApp Business a Meta Ads
+
+Antes de crear la primera campaña de WhatsApp tienes que unir tres piezas: tu número de WhatsApp Business, tu página de Facebook y tu portafolio comercial (antes Business Manager). Las pantallas cambian seguido, pero el camino a diciembre de 2026 es este:
+
+1. **Instala WhatsApp Business** en el celular del negocio con el número que van a ver tus clientes. Completa el perfil: nombre, categoría, horario, dirección y catálogo si vendes productos.
+2. **Entra a la configuración de tu página de Facebook** y busca la sección de cuentas vinculadas. Elige WhatsApp, escribe el número y confirma con el código que te llega al chat.
+3. **Revisa que la página esté dentro de tu portafolio comercial** y que tu usuario tenga permisos completos sobre ella y sobre la cuenta publicitaria.
+4. **Haz la prueba en el administrador de anuncios.** Al crear el anuncio y elegir WhatsApp como destino, el número tiene que aparecer para seleccionarlo. Si no aparece, casi siempre es un tema de permisos o de que el número se vinculó a otra página.
+5. **Si usas la API de WhatsApp Business** (por ejemplo, con un CRM o un asistente con IA), el número se conecta desde el portafolio comercial o el proveedor, no desde la app del celular. Hazlo antes de lanzar la pauta para no cambiar de número en plena campaña.
+
+Un detalle útil de Meta Ads con WhatsApp Business: a la fecha, cuando la persona te escribe desde un anuncio, Meta abre una ventana de atención en la que tus respuestas no se cobran como mensajes de plantilla. Si usas la API, confirma con tu proveedor cómo te factura esas conversaciones.
+
 ## Cómo configurar una campaña de WhatsApp paso a paso
 
-1. **Conecta WhatsApp Business** a tu página y a tu portafolio comercial en Meta.
+1. **Conecta WhatsApp Business** a tu página y a tu portafolio comercial en Meta, como expliqué arriba.
 2. **Crea la campaña** con el objetivo que elegiste y selecciona WhatsApp como app de mensajes.
 3. **Define el público.** En la mayoría de casos funciona bien una segmentación amplia por ubicación, edad y país, y dejar que el creativo haga el filtro.
 4. **Escribe el mensaje prellenado.** Que ayude a tu equipo a saber de qué anuncio viene la persona. Por ejemplo: "Hola, quiero información del curso de inglés para adultos".
@@ -105,6 +140,9 @@ La tercera opción requiere un proveedor de WhatsApp Business o desarrollo, pero
 - Medir solo el costo por conversación.
 - Lanzar más campañas cuando el problema es que nadie responde.
 - No tener una respuesta inicial clara que pregunte lo necesario para calificar.
+- Vincular el número a una página y luego intentar pautar desde otra: el número no aparece en el administrador de anuncios.
+- Hacer campañas por WhatsApp masivas a bases compradas o a contactos que no dieron permiso. Los bloqueos y reportes bajan la calidad del número y Meta te restringe los envíos.
+- Mandar la misma promoción a toda la base cada semana. Segmenta por lo que compró cada cliente y cuándo, o la gente se sale.
 
 Si tus clientes potenciales llegan pero no compran, el problema puede estar en el proceso comercial más que en la pauta. Lo explico en [por qué tus clientes potenciales no se convierten](/blog/leads-que-no-se-convierten/).
 
@@ -115,6 +153,14 @@ Si ya estás pautando a WhatsApp y sientes que llegan muchos mensajes pero pocas
 Si tienes un consultorio, clínica o centro de estética, aquí te explico cómo trabajo la [publicidad para médicos y clínicas](/servicios/publicidad-para-medicos-y-clinicas/).
 
 ## Preguntas frecuentes
+
+### ¿Qué diferencia hay entre una campaña de mensajes en Meta Ads y una difusión de WhatsApp?
+
+La campaña de mensajes en Meta Ads es pauta: le muestra tu anuncio a gente nueva y la lleva a tu chat. La difusión o los mensajes masivos le escriben a gente que ya está en tu base y aceptó recibir tus mensajes. La primera consigue clientes; la segunda los hace volver a comprar.
+
+### ¿Puedo hacer campañas por WhatsApp masivas sin que me bloqueen el número?
+
+Sí, si usas la API de WhatsApp Business con plantillas aprobadas y solo le escribes a quien te dio permiso. Lo que más pone en riesgo el número son los bloqueos y reportes de los usuarios. Envía poco, segmentado y con opción clara de dejar de recibir mensajes.
 
 ### ¿Necesito WhatsApp Business para hacer anuncios a WhatsApp?
 

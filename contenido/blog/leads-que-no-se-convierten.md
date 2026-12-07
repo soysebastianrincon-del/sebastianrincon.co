@@ -1,7 +1,7 @@
 ---
 titulo: Por qué tus leads no se convierten en clientes (y cómo arreglarlo)
-seo_titulo: Leads que no se convierten: causas y solución
-descripcion: Si llegan clientes potenciales pero nadie compra, el problema puede estar en la pauta, la respuesta o el seguimiento. Diagnóstico y acciones concretas.
+seo_titulo: Leads que no se convierten en clientes: 5 causas
+descripcion: ¿Te llegan leads pero nadie compra? Las 5 causas más comunes (respuesta lenta, mala calificación, cero seguimiento) y cómo arreglar cada una esta semana.
 palabra_clave: leads que no se convierten
 categoria: empresas-de-servicios
 fecha: 2026-11-22

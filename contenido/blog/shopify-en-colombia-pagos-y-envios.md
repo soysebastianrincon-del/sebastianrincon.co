@@ -5,14 +5,35 @@ descripcion: Cómo vender con Shopify en Colombia: pasarelas que integran (Wompi
 palabra_clave: Shopify en Colombia
 categoria: shopify
 fecha: 2026-11-22
+actualizado: 2026-12-07
 resumen: Shopify funciona en Colombia, pero sin Shopify Payments. Cobras con una pasarela local (Wompi, Mercado Pago, PayU, ePayco u otra), vendes en pesos, despachas con una app de transportadoras y emites la factura electrónica con una integración a tu software contable.
 ---
 
-¿Se puede vender con Shopify en Colombia? Sí, y funciona muy bien. Pero hay una diferencia importante frente a Estados Unidos o España: a noviembre de 2026, **Shopify Payments no está disponible en Colombia**. Eso significa que cobras con una pasarela de pago local, y que Shopify cobra una comisión adicional por usarla.
+¿Se puede vender con Shopify en Colombia? Sí, y funciona muy bien. Pero hay una diferencia importante frente a Estados Unidos o España: a diciembre de 2026, **Shopify Payments no está disponible en Colombia**. Eso significa que cobras con una pasarela de pago local, y que Shopify cobra una comisión adicional por usarla.
 
 Para que una tienda Shopify en Colombia opere bien necesitas resolver cuatro cosas: con qué pasarela cobras (tarjeta, PSE, Nequi), cómo muestras los precios en pesos, cómo despachas (incluida la contraentrega) y cómo emites la factura electrónica ante la DIAN. Si una de las cuatro falla, pierdes ventas o te metes en un problema contable.
 
 Te lo cuento desde la práctica. Además de montar tiendas para clientes de Since, tengo la mía: Cumbre Café Gourmet, el café de especialidad de mi familia en Salamina, Caldas, vende en Shopify con envíos a toda Colombia. Lo que sigue es lo que hay que configurar y en qué orden.
+
+## ¿Cómo funciona Shopify en Colombia?
+
+Shopify funciona en Colombia igual que en cualquier país: pagas un plan mensual en dólares, eliges una plantilla, cargas tus productos y vendes desde tu propio dominio. Lo que cambia es la parte local: el cobro, la logística y la facturación los resuelves con proveedores colombianos que se conectan a la tienda.
+
+### ¿Shopify funciona en Colombia?
+
+Sí. Puedes abrir la tienda con tus datos de Colombia, vender en pesos, cobrar con tarjeta, PSE o Nequi a través de una pasarela local y despachar a todo el país. Así operan las páginas Shopify en Colombia, incluida la de Cumbre Café.
+
+### ¿Shopify Payments está disponible en Colombia?
+
+No. A diciembre de 2026, Shopify Payments no aparece en la lista oficial de países donde está disponible. En Latinoamérica, México sí está en esa lista; Colombia no. Por eso todas las tiendas colombianas cobran con una pasarela externa, y Shopify agrega una comisión por cada venta que pasa por ella.
+
+### Qué necesitas para empezar a vender
+
+1. **Plan de Shopify** pagado con una tarjeta que acepte cobros en dólares.
+2. **RUT y cuenta bancaria** del negocio, que te van a pedir las pasarelas para desembolsarte la plata.
+3. **Cuenta aprobada en una pasarela** (Wompi, Bold, Mercado Pago u otra). La aprobación puede tardar unos días, así que solicítala desde el principio.
+4. **Dominio propio**, para que tu tienda no quede con la dirección genérica de Shopify.
+5. **Transportadora o app de envíos** y **software de facturación electrónica**, que explico más abajo.
 
 ## Pagos en Shopify Colombia: cómo funcionan sin Shopify Payments
 
@@ -24,19 +45,37 @@ Las consecuencias prácticas son estas:
 - **La experiencia de pago cambia según la pasarela**. Algunas abren una ventana o redirigen al cliente a otra página para pagar. Otras permiten pagar con tarjeta sin salir del checkout. Cada salto extra es una oportunidad de que el cliente abandone.
 - **Los métodos locales dependen de la pasarela**. PSE, Nequi, Daviplata, Bancolombia o pago en efectivo en puntos físicos no los da Shopify: los da el proveedor que conectes.
 
-### Qué pasarelas de pago integran con Shopify en Colombia
+### Pasarelas de pago para Shopify en Colombia: comparación
 
-Las opciones cambian, así que la fuente de verdad es tu propio administrador: en Configuración > Pagos aparecen los proveedores disponibles para una tienda registrada en Colombia. A noviembre de 2026, las que más se usan son:
+Las opciones cambian, así que la fuente de verdad es tu propio administrador: en Configuración > Pagos aparecen los proveedores disponibles para una tienda registrada en Colombia, y en la tienda de apps de Shopify están las pasarelas que se instalan como app. A diciembre de 2026, estas son las más usadas:
 
-| Pasarela | Cómo se integra | Qué revisar |
-|---|---|---|
-| Wompi | App en la tienda de apps de Shopify | Si el pago con tarjeta queda dentro del checkout y qué métodos locales habilita |
-| Mercado Pago | Proveedor de pagos en el administrador | Si el cliente es redirigido y si le pide crear cuenta |
-| PayU | Proveedor de pagos en el administrador | Métodos disponibles y tiempos de desembolso |
-| ePayco | Proveedor o app, según disponibilidad | Comisiones vigentes y experiencia de pago |
-| PayPal | Proveedor en el administrador | Útil si vendes al exterior |
+| Pasarela | Cómo se integra | Métodos que anuncia | Qué revisar |
+|---|---|---|---|
+| Wompi | Dos apps: Wompi Pagos y Wompi Tarjetas | Tarjetas, PSE, Nequi y corresponsales bancarios | Que el pago con tarjeta quede dentro del checkout y que las llaves estén bien |
+| Bold | App en la tienda de apps de Shopify | Tarjetas nacionales e internacionales, PSE y billeteras digitales | Experiencia de pago en celular y tiempos de desembolso |
+| Mercado Pago | Proveedor de pagos en el administrador | Depende de lo que tenga habilitado tu cuenta | Si el cliente es redirigido y si le pide crear cuenta |
+| PayU | Proveedor de pagos en el administrador | Depende de lo que tenga habilitado tu cuenta | Métodos disponibles y tiempos de desembolso |
+| ePayco | Proveedor o app, según disponibilidad | Depende de lo que tenga habilitado tu cuenta | Comisiones vigentes y experiencia de pago |
+| Payvalida | App en la tienda de apps de Shopify | Tarjetas, PSE, Nequi, Daviplata y efectivo (Efecty) | Si tu público paga mucho en efectivo |
+| PayPal | Proveedor en el administrador | Cuenta PayPal y tarjetas | Útil si vendes al exterior |
 
-No te doy las comisiones de cada una porque cambian y dependen del volumen y del método de pago. Pídelas por escrito a cada proveedor y compáralas con tu ticket promedio: un valor fijo por transacción pesa mucho más en una venta de $40.000 que en una de $400.000.
+Los métodos de la tabla son los que cada proveedor anuncia en su ficha. Confirma con ellos cuáles quedan activos para tu cuenta, porque varían según el tipo de negocio.
+
+No te doy las comisiones de cada una porque cambian y dependen del volumen y del método de pago. Pídelas por escrito a cada proveedor y compáralas con tu ticket promedio: un valor fijo por transacción pesa mucho más en una venta de $40.000 que en una de $400.000. Y súmale siempre la comisión de Shopify por pasarela externa.
+
+### Wompi en Shopify: cómo instalarlo
+
+Wompi es de las pasarelas más usadas en tiendas Shopify colombianas. A diciembre de 2026 tiene dos apps: **Wompi Pagos**, que cobra con todos sus métodos (tarjetas, PSE, Nequi), y **Wompi Tarjetas**, que permite pagar con tarjeta sin salir de tu tienda. El proceso general es este:
+
+1. **Abre tu cuenta en Wompi** y espera la aprobación. Ten a mano los documentos del negocio que te pidan, como el RUT y los datos de la cuenta bancaria.
+2. **Copia tus llaves de producción** desde el panel de Wompi. No uses las de pruebas en la tienda real.
+3. **Instala la app Wompi Pagos** desde la tienda de apps de Shopify, acepta los permisos y pega tus llaves en la configuración inicial.
+4. **Activa el método de pago** en Configuración > Pagos de Shopify y revisa que quede visible en el checkout.
+5. **Haz una compra real de bajo valor** desde el celular, pagando con PSE y con tarjeta. Revisa que el pedido quede como pagado en Shopify.
+6. **Si quieres pago con tarjeta dentro de la tienda**, instala después Wompi Tarjetas y repite la prueba. La documentación de Wompi recomienda dejar funcionando primero la app de pagos y después agregar la de tarjetas.
+7. **Verifica la medición:** confirma que la compra aparece en el píxel de Meta y en Google después de pagar.
+
+Si la app muestra errores con las llaves, el problema suele ser haber copiado las de pruebas o de otra cuenta. Escríbele al soporte de Wompi antes de lanzar pauta.
 
 ### Cómo elegir la pasarela
 
@@ -125,9 +164,17 @@ Si ya tienes la tienda y algo de esto no te cuadra (pagos que no registran, env�
 
 ## Preguntas frecuentes
 
+### ¿Cuál es la mejor pasarela de pagos para Shopify en Colombia?
+
+No hay una sola respuesta. La mejor es la que acepta los métodos que usa tu cliente (tarjeta, PSE y Nequi como mínimo), deja pagar con pocos pasos desde el celular y registra bien la compra en Shopify y en el píxel. Compara dos o tres con una compra real antes de decidir.
+
+### ¿Cómo conecto Wompi a Shopify?
+
+Abres tu cuenta en Wompi, instalas la app Wompi Pagos desde la tienda de apps de Shopify, pegas tus llaves de producción y activas el método en Configuración > Pagos. Después haces una compra real de prueba para confirmar que el pedido queda pagado.
+
 ### ¿Shopify Payments funciona en Colombia?
 
-No. A noviembre de 2026, Shopify Payments no está disponible para tiendas registradas en Colombia. Debes usar una pasarela externa como Wompi, Mercado Pago o PayU, y Shopify cobra una comisión adicional según tu plan.
+No. A diciembre de 2026, Shopify Payments no está disponible para tiendas registradas en Colombia. Debes usar una pasarela externa como Wompi, Mercado Pago o PayU, y Shopify cobra una comisión adicional según tu plan.
 
 ### ¿Puedo recibir pagos por PSE y Nequi en Shopify?
 
