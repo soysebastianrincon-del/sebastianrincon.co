@@ -56,7 +56,7 @@ RELACIONADOS = {
     'servicios/pauta-google-ads/index.html': ['google-ads'],
     'servicios/tiendas-shopify/index.html': ['shopify'],
     'servicios/pauta-empresas-de-servicios/index.html': ['empresas-de-servicios'],
-    'servicios/publicidad-para-medicos-y-clinicas/index.html': ['politicas-de-publicidad-en-salud', 'seguimiento-comercial-con-ia', 'leads-que-no-se-convierten', 'campanas-de-whatsapp-meta-ads', 'embudo-de-venta-para-servicios-high-ticket', 'costo-por-cliente-potencial'],
+    'servicios/publicidad-para-medicos-y-clinicas/index.html': ['publicidad-para-medicos-en-colombia', 'politicas-de-publicidad-en-salud', 'seguimiento-comercial-con-ia', 'leads-que-no-se-convierten', 'campanas-de-whatsapp-meta-ads', 'embudo-de-venta-para-servicios-high-ticket', 'costo-por-cliente-potencial'],
     'servicios/index.html': ['estrategia'],
     'sobre-mi/index.html': ['que-es-un-trafficker', 'agencia-o-trafficker-freelance', 'cuanto-cobra-un-trafficker', 'auditoria-de-cuenta-publicitaria'],
     'resultados/index.html': ['que-es-el-roas', 'metricas-de-meta-ads', 'costo-por-cliente-potencial', 'auditoria-de-cuenta-publicitaria'],

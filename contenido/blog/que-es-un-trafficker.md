@@ -125,6 +125,8 @@ Con eso claro, decide si conviene una campaña de mensajes a WhatsApp, una de b�
 
 En Since Agencia Marketing Digital, la agencia que fundé, cada cliente tiene un trafficker asignado. Hemos acompañado a más de 100 empresas en Colombia, Estados Unidos, México, Ecuador, Perú, Curazao y otros países. Y un principio que no negocio: las ventas van antes que el alcance. Si quieres ver cómo trabajo la pauta, mira el servicio de [trafficker de Meta Ads](/servicios/pauta-meta-ads/) o el de [especialista en Google Ads](/servicios/pauta-google-ads/).
 
+Si buscas a alguien que haga este trabajo por ti, en mi equipo de Since trabajamos el [servicio de Google Ads para empresas](/servicios/pauta-google-ads/), la [pauta en Meta Ads](/servicios/pauta-meta-ads/), la [creación de tiendas Shopify en Colombia](/servicios/tiendas-shopify/) y la [publicidad para médicos y clínicas](/servicios/publicidad-para-medicos-y-clinicas/). Si quieres saber más de mí, aquí está [quién es Sebastián Rincón](/sobre-mi/).
+
 Si quieres que revise tu cuenta o me cuentes tu proyecto, escríbeme por WhatsApp. Te digo con honestidad si la pauta es el siguiente paso o si primero hay que ajustar otra cosa.
 
 ## Preguntas frecuentes

@@ -160,6 +160,8 @@ Esta parte no la improvises. Un error de configuración aquí se nota meses desp
 
 Este último punto es el que más veo fallar. Si vas a pautar, lee [cómo funcionan el píxel de Meta y la API de conversiones](/blog/pixel-de-meta-y-api-de-conversiones/) antes de gastar el primer peso. Y si prefieres que te entreguen la tienda con todo esto resuelto, en [creación de tiendas Shopify](/servicios/tiendas-shopify/) te cuento cómo trabajo.
 
+Cuando tu tienda ya cobra y despacha bien, el siguiente paso es traerle tráfico: con [Google Ads y Shopping](/servicios/pauta-google-ads/) para quien ya busca tu producto y con [Meta Ads](/servicios/pauta-meta-ads/) para crear demanda.
+
 Si ya tienes la tienda y algo de esto no te cuadra (pagos que no registran, envíos que te comen el margen, facturas que no salen), escríbeme por WhatsApp y revisamos tu configuración.
 
 ## Preguntas frecuentes

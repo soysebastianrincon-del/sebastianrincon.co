@@ -45,3 +45,13 @@ jobs:
     steps:
       - id: deployment
         uses: actions/deploy-pages@v4
+
+  indexnow:
+    # Avisa a Bing (y ChatGPT/Copilot, que usan Bing) de las páginas publicadas.
+    needs: deploy
+    runs-on: ubuntu-latest
+    continue-on-error: true
+    steps:
+      - uses: actions/checkout@v4
+      - name: Enviar URLs a IndexNow
+        run: python3 herramientas/indexnow.py
