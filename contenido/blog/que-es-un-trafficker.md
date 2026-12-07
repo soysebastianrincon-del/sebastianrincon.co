@@ -1,7 +1,7 @@
 ---
 titulo: Qué es un trafficker y qué hace en tu negocio
-seo_titulo: Qué es un trafficker y qué hace realmente
-descripcion: Qué es un trafficker digital, qué hace en Meta Ads y Google Ads, en qué se diferencia de un community manager y cómo saber si tu negocio necesita uno.
+seo_titulo: Qué es un trafficker digital y qué hace (2026)
+descripcion: Un trafficker digital maneja tu pauta en Meta Ads y Google Ads para convertirla en ventas. Qué hace, qué no hace y cómo saber si tu negocio necesita uno.
 palabra_clave: qué es un trafficker
 categoria: estrategia
 fecha: 2026-11-22
