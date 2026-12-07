@@ -150,6 +150,8 @@ En mi servicio de [trafficker de Meta Ads](/servicios/pauta-meta-ads/) trabajamo
 
 Si ya estás pautando a WhatsApp y sientes que llegan muchos mensajes pero pocas ventas, escríbeme por WhatsApp. Revisamos tu campaña y cómo están respondiendo tus chats.
 
+Las campañas de WhatsApp funcionan especialmente bien en servicios de alto valor. Mira cómo lo trabajo en la [pauta para empresas de servicios](/servicios/pauta-empresas-de-servicios/).
+
 Si tienes un consultorio, clínica o centro de estética, aquí te explico cómo trabajo la [publicidad para médicos y clínicas](/servicios/publicidad-para-medicos-y-clinicas/).
 
 ## Preguntas frecuentes

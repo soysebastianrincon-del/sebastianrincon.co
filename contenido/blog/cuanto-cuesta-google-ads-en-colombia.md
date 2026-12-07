@@ -112,6 +112,8 @@ Mi principio es simple: los números se explican. Antes de recomendar cuánto in
 
 Si vendes servicios, te recomiendo leer cómo estructuro las [campañas de Google Ads para empresas de servicios](/blog/google-ads-para-empresas-de-servicios/), porque ahí es donde más se nota la diferencia entre una cuenta bien armada y una que quema plata. Y si quieres que alguien lleve tu cuenta con este método, puedes ver mi servicio como [especialista en Google Ads](/servicios/pauta-google-ads/).
 
+Si ya tienes claro el presupuesto y quieres [contratar Google Ads con un especialista](/servicios/pauta-google-ads/), escríbeme y lo revisamos bajo cotización sin compromiso.
+
 Si ya tienes una cuenta y no sabes si estás pagando de más, escríbeme por WhatsApp. Revisamos tu costo por cliente y te digo dónde se está yendo la plata.
 
 ## Preguntas frecuentes
