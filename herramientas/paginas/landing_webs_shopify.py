@@ -1,11 +1,12 @@
 import sys
-sys.path.insert(0, '/home/user/sebastianrincon.co/herramientas')
+import os
+sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 import generar as g
 
 D = 1
 U = '/paginas-web-y-tiendas-shopify/'
 T = 'Páginas web y tiendas Shopify desde $700.000 | Sebastián Rincón'
-DESC = 'Diseño de páginas web, landing pages y tiendas Shopify listas para vender y para recibir pauta en Google y Meta. Precios desde y cotización por WhatsApp.'
+DESC = 'Diseño de páginas web, landing pages y tiendas Shopify listas para vender y para recibir pauta en Google y Meta. Precios desde $700.000 y cotización por WhatsApp.'
 A = g.ARROW
 CHECK = '<svg class="ck" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>'
 WA = g.WA
@@ -40,8 +41,7 @@ graph = [g.PERSON, g.WEBSITE,
                      for n, pr, *_ in PAQUETES]},
          {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in FAQ]}]
 
-head = g.head(D, T, DESC, U, graph).replace(
-    'content="index, follow, max-image-preview:large, max-snippet:-1"', 'content="noindex, follow"')
+head = g.head(D, T, DESC, U, graph)
 r = lambda u: g.r(u, D)
 
 paq = ''
@@ -158,7 +158,6 @@ body = f'''
 </footer>
 '''
 html = head + '\n' + body + '\n' + g.tail(D)
-import os
-os.makedirs('/home/user/sebastianrincon.co/sitio' + U, exist_ok=True)
-open('/home/user/sebastianrincon.co/sitio' + U + 'index.html', 'w').write(html)
+os.makedirs(g.SITIO + U, exist_ok=True)
+open(g.SITIO + U + 'index.html', 'w', encoding='utf-8').write(html)
 print('ok')

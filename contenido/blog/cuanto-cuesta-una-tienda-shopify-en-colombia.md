@@ -1,6 +1,6 @@
 ---
 titulo: Cuánto cuesta una tienda Shopify en Colombia (guía 2026)
-seo_titulo: Cuánto cuesta una tienda Shopify en Colombia 2026
+seo_titulo: Cuánto cuesta una tienda Shopify en Colombia
 descripcion: Qué pagas al montar una tienda Shopify en Colombia: plan en dólares, tema, apps, comisiones, dominio y montaje. Costos fijos, variables y un ejemplo en pesos.
 palabra_clave: cuánto cuesta una tienda Shopify en Colombia
 categoria: shopify
@@ -97,7 +97,7 @@ Antes de instalar una app, revisa si el tema ya lo hace. Menos apps también sig
 
 ### El montaje: hacerlo tú o contratarlo
 
-Aquí no te voy a dar una cifra, porque varía muchísimo según el alcance. Lo que define el costo del montaje es:
+No hay una cifra única, porque varía muchísimo según el alcance. Lo que define el costo del montaje es:
 
 - Cuántos productos y variantes hay que cargar.
 - Si hay fotos y textos listos o hay que producirlos.
@@ -105,7 +105,7 @@ Aquí no te voy a dar una cifra, porque varía muchísimo según el alcance. Lo 
 - La conexión con el píxel de Meta, la API de conversiones, Google Analytics y los catálogos.
 - Si incluye diseño a medida o se trabaja sobre un tema.
 
-Si lo haces tú, el costo es tiempo. Si lo contratas, pide el detalle de lo que incluye: una tienda sin medición te cuesta plata cuando empiezas a pautar. En [mi servicio de creación de tiendas Shopify](/servicios/tiendas-shopify/) la tienda se entrega lista para pautar: pagos, envíos, facturación y medición conectados.
+Si lo haces tú, el costo es tiempo. Si lo contratas, pide el detalle de lo que incluye: una tienda sin medición te cuesta plata cuando empiezas a pautar. En [mi servicio de creación de tiendas Shopify](/servicios/tiendas-shopify/) la tienda se entrega lista para pautar: pagos, envíos, facturación y medición conectados. Como referencia, mi paquete de tienda Shopify arranca desde $1.000.000 COP hasta 200 productos ([ver paquetes y precios](/paginas-web-y-tiendas-shopify/)).
 
 ## Ejemplo: presupuesto del primer año en pesos
 
