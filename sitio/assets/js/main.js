@@ -68,8 +68,9 @@
     var msg = 'Hola Sebastián, soy ' + f.get('nombre') +
       (f.get('empresa') ? ' de ' + f.get('empresa') : '') +
       (f.get('pais') ? ' (' + f.get('pais') + ')' : '') +
-      '. Me interesa: ' + f.get('servicio') + '. ' + (f.get('mensaje') || '');
-    (window.dataLayer = window.dataLayer || []).push({ event: 'generate_lead', method: 'formulario_whatsapp', form_name: form.dataset.name || 'contacto', page: location.pathname, servicio: f.get('servicio') });
+      '. Me interesa: ' + f.get('servicio') + '. ' +
+      (f.get('inversion') ? 'Inversión mensual en pauta: ' + f.get('inversion') + '. ' : '') + (f.get('mensaje') || '');
+    (window.dataLayer = window.dataLayer || []).push({ event: 'generate_lead', method: 'formulario_whatsapp', form_name: form.dataset.name || 'contacto', page: location.pathname, servicio: f.get('servicio'), inversion: f.get('inversion') || '' });
     window.open('https://wa.me/' + WA + '?text=' + encodeURIComponent(msg.trim()), '_blank', 'noopener');
   });
 })();
