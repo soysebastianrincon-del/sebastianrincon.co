@@ -1067,3 +1067,12 @@ h1[style*="font-size"]{font-size:clamp(2.1rem,3.6vw,3.2rem)!important;line-heigh
 /* Sección guía en fondo claro */
 .svc-guide.paper{background:var(--paper);color:var(--paper-text)}
 .svc-guide.paper h2{color:var(--paper-text)}
+/* Tiendas Shopify: precio con un solo paquete */
+.price-grid{display:grid;grid-template-columns:minmax(0,6fr) minmax(0,5fr);gap:48px 72px;align-items:start}
+.price-grid h2{font-size:clamp(2.6rem,5.6vw,5rem);font-stretch:75%;line-height:.92;letter-spacing:-.018em;margin-bottom:28px}
+.price-grid .prose p + p{margin-top:14px}
+.price-extra{display:grid;gap:12px;margin:18px 0 26px;padding:0;list-style:none}
+.price-extra li{padding:14px 0;border-top:1px solid var(--paper-rule);color:var(--paper-muted)}
+.price-extra li b{color:var(--paper-text);font-weight:600}
+.svc-cases .pf-grid{margin-top:0}
+@media (max-width:1020px){.price-grid{grid-template-columns:minmax(0,1fr)}}
