@@ -46,6 +46,7 @@ SERVICIOS = [
     ('/servicios/pauta-meta-ads/', 'Pauta en Meta Ads'),
     ('/servicios/pauta-google-ads/', 'Pauta en Google Ads'),
     ('/servicios/tiendas-shopify/', 'Tiendas en Shopify'),
+    ('/paginas-web-y-tiendas-shopify/', 'Páginas web y landing pages'),
     ('/servicios/pauta-empresas-de-servicios/', 'Pauta para empresas de servicios'),
     ('/servicios/publicidad-para-medicos-y-clinicas/', 'Publicidad para médicos y clínicas'),
 ]
@@ -174,10 +175,10 @@ def footer(depth, slugs_existentes):
         <a href="{pref(depth)}" class="logo"><img class="logo-mark" src="{r('/assets/img/marca/sr-mark.png', depth)}" alt="" width="38" height="33"><span>Sebastián Rincón<small>Pauta digital · Embudos de venta</small></span></a>
         <p class="foot-about">Sebastián Rincón Peña, trafficker con 8 años invirtiendo en Meta Ads y Google Ads. Fundador de Since Agencia Marketing Digital. Colombia.</p>
       </div>
-      <div><h4>Servicios</h4><ul>{serv}</ul></div>
-      <div><h4>Guías</h4><ul>{guias}</ul></div>
-      <div><h4>Empresas</h4><ul><li><a href="https://agenciasincemarketing.com" target="_blank" rel="noopener">Since Colombia</a></li><li><a href="https://agenciamarketingecuador.com" target="_blank" rel="noopener">Since Ecuador</a></li><li><a href="https://medipro.com.co" target="_blank" rel="noopener">Medipro</a></li><li><a href="https://cumbrecafegourmet.com" target="_blank" rel="noopener">Cumbre Café Gourmet</a></li><li><a href="https://mrsolucionesintegrales.co" target="_blank" rel="noopener">MR Soluciones Integrales</a></li></ul></div>
-      <div><h4>Contacto</h4><ul>
+      <div><p class="foot-h">Servicios</p><ul>{serv}</ul></div>
+      <div><p class="foot-h">Guías</p><ul>{guias}</ul></div>
+      <div><p class="foot-h">Empresas</p><ul><li><a href="https://agenciasincemarketing.com" target="_blank" rel="noopener">Since Colombia</a></li><li><a href="https://agenciamarketingecuador.com" target="_blank" rel="noopener">Since Ecuador</a></li><li><a href="https://medipro.com.co" target="_blank" rel="noopener">Medipro</a></li><li><a href="https://cumbrecafegourmet.com" target="_blank" rel="noopener">Cumbre Café Gourmet</a></li><li><a href="https://mrsolucionesintegrales.co" target="_blank" rel="noopener">MR Soluciones Integrales</a></li></ul></div>
+      <div><p class="foot-h">Contacto</p><ul>
         <li><a href="{WA}" target="_blank" rel="noopener">WhatsApp</a></li>
         <li><a href="https://www.instagram.com/soysebastianrincon/" target="_blank" rel="noopener">Instagram</a></li>
         <li><a href="https://www.linkedin.com/in/sebastian-rincon-pe%C3%B1a/" target="_blank" rel="noopener me">LinkedIn</a></li>
@@ -240,9 +241,7 @@ def head(depth, titulo, desc, url, graph, og_type='website', extra=''):
 <link rel="icon" type="image/png" href="{r('/assets/img/marca/favicon.png', depth)}">
 <link rel="apple-touch-icon" href="{r('/assets/img/marca/apple-touch-icon.png', depth)}">
 <link rel="alternate" type="application/rss+xml" title="Blog de Sebastián Rincón" href="{DOM}/blog/feed.xml">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;1,500&family=Roboto:wdth,wght@75..100,400..700&display=swap" rel="stylesheet">
+<link rel="preload" href="{r('/assets/fonts/roboto-latin.woff2', depth)}" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="{r('/assets/css/styles.css', depth)}?v={CSS_V}">
 <script>document.documentElement.classList.add('js')</script>
 <script type="application/ld+json">
