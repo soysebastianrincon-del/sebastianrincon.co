@@ -1,16 +1,22 @@
 ---
-titulo: Cuánto cuesta una tienda Shopify en Colombia (guía 2026)
+titulo: Cuánto cuesta una tienda Shopify en Colombia (y qué incluye)
 seo_titulo: Cuánto cuesta una tienda Shopify en Colombia
 descripcion: Qué pagas al montar una tienda Shopify en Colombia: plan en dólares, tema, apps, comisiones, dominio y montaje. Costos fijos, variables y un ejemplo en pesos.
 palabra_clave: cuánto cuesta una tienda Shopify en Colombia
 categoria: shopify
 fecha: 2026-11-22
-resumen: Una tienda Shopify en Colombia cuesta el plan mensual en dólares (desde unos 39 USD al mes en Basic, a noviembre de 2026), más tema, apps, comisiones por venta y el montaje. El plan es lo más barato; lo que más pesa es lo que pagas por venta y lo que inviertes en tráfico.
+actualizado: 2026-12-29
+resumen: Una tienda Shopify en Colombia cuesta el plan mensual en dólares (desde unos 39 USD al mes en Basic, a diciembre de 2026), más tema, apps, comisiones por venta y el montaje. El plan es lo más barato; lo que más pesa es lo que pagas por venta y lo que inviertes en tráfico.
 ---
 
-¿Cuánto cuesta una tienda Shopify en Colombia? La respuesta corta: el plan Basic cuesta alrededor de **39 dólares al mes** con pago mensual, o unos **29 dólares al mes** si pagas el año completo (precios de Shopify a noviembre de 2026; verifica en su página de precios porque cambian). A eso le sumas el tema, las apps, las comisiones por cada venta, el dominio y el trabajo de montaje.
+¿Cuánto cuesta una tienda Shopify en Colombia? La respuesta corta: el plan Basic cuesta alrededor de **39 dólares al mes** con pago mensual, o unos **29 dólares al mes** si pagas el año completo (precios de Shopify a diciembre de 2026; verifica en su página de precios porque cambian). A eso le sumas el tema, las apps, las comisiones por cada venta, el dominio y el trabajo de montaje.
 
 El error más común es pensar que el costo de una tienda Shopify es solo el plan. El plan es la parte predecible. Lo que de verdad mueve la cuenta son tres cosas: las comisiones por venta, las apps que se van acumulando cada mes y la pauta que necesitas para que alguien entre a comprar.
+
+Piensa en tu tienda como un local comercial. Hay un gasto inicial, que es adecuar el local, y hay gastos que se repiten, como el arriendo:
+
+- **Costo de montaje:** el diseño, la carga de productos, la configuración de pagos y envíos y las páginas básicas (contacto, políticas, preguntas frecuentes).
+- **Costos que se repiten:** el plan de Shopify, el dominio, algunas aplicaciones y las comisiones por cada venta.
 
 En esta guía te desgloso cada costo, cuáles son fijos y cuáles variables, y te dejo un ejemplo en pesos para que hagas tu propio presupuesto. Lo escribo desde lo que he visto en 8 años montando tiendas y haciendo pauta, y desde mi propia tienda: Cumbre Café Gourmet, la marca de café de mi familia, vende en Shopify con envíos a toda Colombia.
 
@@ -18,7 +24,7 @@ En esta guía te desgloso cada costo, cuáles son fijos y cuáles variables, y t
 
 Shopify cobra sus planes **en dólares**, no en pesos. Eso significa que lo que pagas en pesos sube o baja con la TRM y con el cargo que tu banco cobre por compras internacionales con tarjeta.
 
-A noviembre de 2026, los planes principales son estos (verifica en la [página oficial de precios de Shopify](https://www.shopify.com/pricing) antes de decidir):
+A diciembre de 2026, los planes principales son estos (verifica en la [página oficial de precios de Shopify](https://www.shopify.com/pricing) antes de decidir):
 
 | Plan | Pago mensual | Pago anual (por mes) | Para quién |
 |---|---|---|---|
@@ -37,14 +43,14 @@ El salto a Grow tiene sentido cuando la diferencia en comisiones por venta empie
 
 ## Las comisiones: el costo que casi nadie calcula
 
-Aquí está la parte que más sorprende. En Colombia, **Shopify Payments no está disponible** a noviembre de 2026 (Colombia no aparece en la [lista de países donde funciona Shopify Payments](https://help.shopify.com/en/manual/payments/shopify-payments/supported-countries)). Eso tiene dos consecuencias:
+Aquí está la parte que más sorprende. En Colombia, **Shopify Payments no está disponible** a diciembre de 2026 (Colombia no aparece en la [lista de países donde funciona Shopify Payments](https://help.shopify.com/en/manual/payments/shopify-payments/supported-countries)). Eso tiene dos consecuencias:
 
 1. Tienes que cobrar con una pasarela de pago externa (Wompi, Mercado Pago, PayU, ePayco u otra que aparezca en tu administrador). Cada una cobra su propia comisión por transacción.
-2. Shopify te cobra **una [comisión adicional por usar una pasarela externa](https://help.shopify.com/en/manual/your-account/manage-billing/billing-charges/types-of-charges/third-party-charges/third-party-transaction-fees)**. Según el plan, va aproximadamente del 2 % en Basic al 1 % en Grow y menos del 1 % en Advanced. Revisa la cifra vigente en la sección de pagos de tu administrador.
+2. Shopify te cobra **una [comisión adicional por usar una pasarela externa](https://help.shopify.com/en/manual/your-account/manage-billing/billing-charges/types-of-charges/third-party-charges/third-party-transaction-fees)**. Según el plan, a diciembre de 2026 es del 2 % en Basic, el 1 % en Grow y el 0,6 % en Advanced. Revisa la cifra vigente en la sección de pagos de tu administrador.
 
 Es decir: en cada venta pagas la comisión de la pasarela más la de Shopify. Si la pasarela cobra alrededor del 3 % y Shopify el 2 %, se te va cerca del 5 % de cada venta antes de contar el producto, el envío o la pauta.
 
-En [la guía de pagos y envíos para Shopify en Colombia](/blog/shopify-en-colombia-pagos-y-envios/) te explico qué pasarelas integran con Shopify y cómo se manejan los pagos contraentrega y por transferencia.
+En [la guía de pagos y envíos para Shopify en Colombia](/blog/shopify-en-colombia-pagos-y-envios/) te explico cómo se manejan los pagos contraentrega y por transferencia, y en [pasarelas de pago para Shopify en Colombia](/blog/pasarelas-de-pago-shopify-colombia/) te ayudo a elegir la tuya.
 
 ### Cuándo pasar de Basic a Grow
 
@@ -73,6 +79,10 @@ Estos son los rubros que debes tener en el presupuesto. Los separo en fijos (los
 | Montaje y diseño | Único | Lo haces tú o pagas a un freelance o agencia |
 | Fotos y contenido | Único y recurrente | Producción inicial y nuevas fotos por lanzamiento |
 | Pauta | Variable | Presupuesto diario en Meta Ads o Google Ads |
+
+### El dominio
+
+El dominio es la dirección de tu tienda en internet. Tener uno propio (tumarca.com o tumarca.co) da mucha más confianza que una dirección genérica. Se paga una vez al año, su precio depende de la terminación que elijas y se puede comprar dentro del mismo Shopify, lo que hace más sencilla la conexión.
 
 ### El tema: gratis o de pago
 
@@ -107,6 +117,15 @@ No hay una cifra única, porque varía muchísimo según el alcance. Lo que defi
 
 Si lo haces tú, el costo es tiempo. Si lo contratas, pide el detalle de lo que incluye: una tienda sin medición te cuesta plata cuando empiezas a pautar. En [mi servicio de creación de tiendas Shopify](/servicios/tiendas-shopify/) la tienda se entrega lista para pautar: pagos, envíos, facturación y medición conectados. Como referencia, mi paquete de tienda Shopify arranca desde $1.000.000 COP hasta 200 productos ([ver paquetes y precios](/paginas-web-y-tiendas-shopify/)).
 
+### Los costos que casi nadie te cuenta
+
+No son costos obligatorios de Shopify, pero sí son parte de vender por internet:
+
+- **Fotos de producto:** una tienda con fotos oscuras o borrosas vende menos, por bueno que sea el producto.
+- **Envíos:** decide si los paga el cliente, si van en el precio o si son gratis desde cierto monto. Que el costo quede claro desde el principio, porque un cobro sorpresa al final hace que la gente abandone el carrito.
+- **Publicidad:** tener la tienda no significa que la gente llegue sola. Necesitas llevar visitas con redes, pauta o contenido.
+- **Tiempo de atención:** responder preguntas, despachar pedidos y gestionar cambios sigue siendo parte del trabajo.
+
 ## Ejemplo: presupuesto del primer año en pesos
 
 Este es un ejemplo ilustrativo, no una cotización. Supongamos una tienda pequeña en plan Basic con pago anual y una TRM de $4.000:
@@ -133,13 +152,19 @@ A eso súmale la pauta. Si no sabes cuánto destinar, en [cuánto invertir en Me
 - **Montar la tienda sin medición.** Sin píxel y API de conversiones bien conectados, la pauta optimiza a ciegas.
 - **Comparar solo el precio del plan con otras plataformas.** Compara el costo total: plan, comisiones, apps y lo que te cuesta en tiempo operar. En [Shopify vs otras plataformas](/blog/shopify-vs-otras-plataformas/) hago esa comparación.
 
+## ¿Vale la pena la inversión?
+
+Si hoy vendes solo por Instagram o WhatsApp, probablemente pierdes ventas por cosas simples: un cliente que escribe a las 11 de la noche y nadie le responde, alguien que quiere pagar con tarjeta y no puede, o una persona que no se anima a comprarle a un perfil sin una página que respalde la marca.
+
+Una tienda propia recibe pedidos y pagos las 24 horas y le da a tu marca una imagen más seria. Por eso la pregunta no es solo cuánto cuesta, sino cuántas ventas estás dejando de hacer por no tenerla.
+
 Si quieres que revisemos juntos el presupuesto de tu tienda, o ya la tienes y quieres saber si está lista para recibir pauta, escríbeme por WhatsApp y lo miramos con tus números.
 
 ## Preguntas frecuentes
 
 ### ¿Shopify cobra en pesos colombianos?
 
-No. A noviembre de 2026, Shopify cobra sus planes en dólares. En pesos pagas según la TRM del día y lo que tu banco cobre por compras internacionales. Tu tienda sí puede mostrar los precios en pesos a tus clientes.
+No. A diciembre de 2026, Shopify cobra sus planes en dólares. En pesos pagas según la TRM del día y lo que tu banco cobre por compras internacionales. Tu tienda sí puede mostrar los precios en pesos a tus clientes.
 
 ### ¿Cuánto es lo mínimo para arrancar una tienda Shopify?
 
@@ -152,6 +177,10 @@ Sí. Como Shopify Payments no está disponible en Colombia, usas una pasarela ex
 ### ¿Vale la pena comprar un tema de pago?
 
 Solo si resuelve una necesidad concreta. Los temas gratuitos de Shopify son rápidos y suficientes para la mayoría de tiendas que arrancan. Si compras uno, es un pago único y puedes probarlo antes en tu tienda.
+
+### ¿Cuánto tiempo tarda en estar lista una tienda Shopify?
+
+Depende de la cantidad de productos y de que tengas listas las fotos, los textos y los datos de tu negocio. Mientras más organizada tengas la información, más rápido sale. Aquí tienes [la lista de lo que necesitas](/blog/que-necesitas-para-abrir-tienda-shopify-colombia/).
 
 ### ¿Qué cuesta más, el plan o la pauta?
 
